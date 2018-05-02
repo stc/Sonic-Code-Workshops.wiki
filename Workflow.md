@@ -1,2 +1,0 @@
-# Tools
-software / hardware / resources
