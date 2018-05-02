@@ -35,9 +35,8 @@ However, on the workshop, we are referring to interaction in a simpler way, wher
  
 # Resources
 ## Sonification: 
-[sonification.de](http://sonification.de/son) & [Sonification HandBook](http://sonification.de/the-sonification-handbook)(pdf)
-International Conference on Auditory Displays: [ICAD](http://www.icad.org/)
+[sonification.de](http://sonification.de/son) & [Sonification HandBook](http://sonification.de/the-sonification-handbook)(pdf), Auditory Displays: [ICAD](http://www.icad.org/)
 ## Pure Data: 
 [BangBook](https://puredata.info/groups/pd-graz/label/book/bangbook.pdf) (pdf), [Programming Electronic Music in Pd](http://www.pd-tutorial.com/)
 ## Processing: 
-[Books](http://shiffman.net/books/) by (the mighty) Daniel Shiffman
+[Books](http://shiffman.net/books/) by Daniel Shiffman
