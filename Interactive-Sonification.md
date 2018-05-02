@@ -1,4 +1,4 @@
-#Sonification
+# Sonification
 Sonification is the use of nonspeech audio to convey information. More  specifically, sonification is the transformation of data relations into perceived relations in an acoustic signal for the purposes of facilitating communication or interpretation.Any technique that uses data as input, and generates (eventually only in response to additional excitation or triggering) sound signals may be called sonification, if and only if
 
    - (A) the sound reflects properties / relations in the input data.
@@ -25,7 +25,7 @@ Sample-based identity is not necessary, yet all possible psychophysical tests sh
 _Comments to (D):_
 In result, “playing a musical instrument” is not a sonification of the performer’s emotional state, since it can not be repeated with the identical data. However, the resulting sound is a sonification of the interactions with the instrument (regarded as data), and in fact, music can be heard with the focus to understand interaction patterns.
 
-#Interaction
+# Interaction
 Interaction's original meaning is a situation where two or more people or things communicate with each other or react to each another, such as in a meaningful conversation. See more on this in cybernetics, especially [Conversation Theory](https://en.wikipedia.org/wiki/Conversation_theory) (by Gordon Pask). 
 
 ![Feedback Loop](http://www.cleanlanguage.co.uk/articles/content_images/Feedback-loops-1.gif)
@@ -33,7 +33,7 @@ image source: [feedback loops](http://www.cleanlanguage.co.uk/articles/articles/
 
 However, on the workshop, we are referring to interaction in a simpler way, where it means that we are manipulating parameters of the system during the process. This helps in the active exploration and navigation within the sonic data. This might be to optimize a sonification in order to make a specific structure in the sound more salient, thus to optimize the sonification according to some objective. 
  
-#Resources
+# Resources
 Sonification: [sonification.de](http://sonification.de/son) & [Sonification HandBook](http://sonification.de/the-sonification-handbook)(pdf)
 International Conference on Auditory Displays: [ICAD](http://www.icad.org/)
 Pure Data: [BangBook](https://puredata.info/groups/pd-graz/label/book/bangbook.pdf) (pdf), [Programming Electronic Music in Pd](http://www.pd-tutorial.com/)
