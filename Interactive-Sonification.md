@@ -34,7 +34,10 @@ image source: [feedback loops](http://www.cleanlanguage.co.uk/articles/articles/
 However, on the workshop, we are referring to interaction in a simpler way, where it means that we are manipulating parameters of the system during the process. This helps in the active exploration and navigation within the sonic data. This might be to optimize a sonification in order to make a specific structure in the sound more salient, thus to optimize the sonification according to some objective. 
  
 # Resources
-## Sonification: [sonification.de](http://sonification.de/son) & [Sonification HandBook](http://sonification.de/the-sonification-handbook)(pdf)
+## Sonification: 
+[sonification.de](http://sonification.de/son) & [Sonification HandBook](http://sonification.de/the-sonification-handbook)(pdf)
 International Conference on Auditory Displays: [ICAD](http://www.icad.org/)
-## Pure Data: [BangBook](https://puredata.info/groups/pd-graz/label/book/bangbook.pdf) (pdf), [Programming Electronic Music in Pd](http://www.pd-tutorial.com/)
-## Processing: [Books](http://shiffman.net/books/) by (the mighty) Daniel Shiffman
+## Pure Data: 
+[BangBook](https://puredata.info/groups/pd-graz/label/book/bangbook.pdf) (pdf), [Programming Electronic Music in Pd](http://www.pd-tutorial.com/)
+## Processing: 
+[Books](http://shiffman.net/books/) by (the mighty) Daniel Shiffman
