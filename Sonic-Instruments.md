@@ -23,7 +23,7 @@ image source: [NIME 2010](http://www.nime.org/archives/) conference paper by T. 
   
 ## Resources
 ### Theory:
-Thor Magnusson: [Of Epistemic Tools](http://sro.sussex.ac.uk/46873/), [The Fenomenology of Musical Instruments](http://sro.sussex.ac.uk/46875/), [Scoring with Code](http://sro.sussex.ac.uk/49749/), Sergi Jordá: [New Musical Interfaces](https://pdfs.semanticscholar.org/5f6e/12f9f4c9385152df83f761bc652b52364f8d.pdf), Peter Brinkmann: [Making Musical Apps](http://libpd.cc/read-the-book/)
+Thor Magnusson: [Of Epistemic Tools](http://sro.sussex.ac.uk/46873/), [The Fenomenology of Musical Instruments](http://sro.sussex.ac.uk/46875/), [Scoring with Code](http://sro.sussex.ac.uk/49749/), Sergi Jordá: [New Musical Interfaces](https://pdfs.semanticscholar.org/5f6e/12f9f4c9385152df83f761bc652b52364f8d.pdf), Peter Brinkmann: [Making Musical Apps](http://libpd.cc/read-the-book/),
  Agoston Nagy: [Visual Sound Instruments](http://www.binaura.net/stc/wrx/text/nagy_agoston_thesis_eng.pdf) (thesis introduction), 
 ### Pure Data: 
 [BangBook](https://puredata.info/groups/pd-graz/label/book/bangbook.pdf) (pdf), [Programming Electronic Music in Pd](http://www.pd-tutorial.com/)
