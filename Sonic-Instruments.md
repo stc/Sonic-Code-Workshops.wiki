@@ -17,7 +17,9 @@ Music and sound related visual interfaces are special area within interaction de
 
 _hint: it's useful to take a pencil and draw a diagram of the included dimensions above. also, it's a very compelling task to analyze existing games, instruments and interfaces based upon the dimensions above_
 
-
+![Epistemologic Dimensions](https://user-images.githubusercontent.com/270431/39574655-49bfbf30-4ed8-11e8-8cf7-c7e6e0ab4c40.png)
+![Dimensions of Sonic Instruments](https://user-images.githubusercontent.com/270431/39574710-736b1942-4ed8-11e8-802a-e63d6caed58c.png)
+image source: [NIME 2010](http://www.nime.org/archives/) conference paper by T. Magnusson
   
 ## Resources
 ### Theory:
