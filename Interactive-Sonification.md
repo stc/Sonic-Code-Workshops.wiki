@@ -32,7 +32,16 @@ Interaction's original meaning is a situation where two or more people or things
 image source: [feedback loops](http://www.cleanlanguage.co.uk/articles/articles/227/1/Feedback-loops/Page1.html)
 
 However, on the workshop, we are referring to interaction in a simpler way, where it means that we are manipulating parameters of the system during the process. This helps in the active exploration and navigation within the sonic data. This might be to optimize a sonification in order to make a specific structure in the sound more salient, thus to optimize the sonification according to some objective. 
- 
+
+## Code that we use during the session:
+- HelloPd 
+- PureDataBasics 
+- ProcessingBasics
+- ImageSonification
+- LiveCamSonification
+- DataSonification
+- WebAPISonification
+
 ## Resources
 ### Sonification: 
 [sonification.de](http://sonification.de/son) & [Sonification HandBook](http://sonification.de/the-sonification-handbook)(pdf), Auditory Displays: [ICAD](http://www.icad.org/)
