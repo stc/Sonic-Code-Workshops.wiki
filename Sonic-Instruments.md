@@ -21,6 +21,16 @@ _hint: it's useful to take a pencil and draw a diagram of the included dimension
 ![Dimensions of Sonic Instruments](https://user-images.githubusercontent.com/270431/39574910-03fd36ca-4ed9-11e8-8cc4-4984c3103db5.png)
 image source: [NIME 2010](http://www.nime.org/archives/) conference paper by T. Magnusson
   
+## Code that we use during the session:
+- HelloPd 
+- PureDataBasics 
+- ProcessingBasics
+- SimpleUIElements
+- SoundAnalysis
+- GenerativeMusic
+- VisualMusic
+- GrainField
+
 ## Resources
 ### Theory:
 Thor Magnusson: [Of Epistemic Tools](http://sro.sussex.ac.uk/46873/), [The Fenomenology of Musical Instruments](http://sro.sussex.ac.uk/46875/), [Scoring with Code](http://sro.sussex.ac.uk/49749/), Sergi Jordá: [New Musical Interfaces](https://pdfs.semanticscholar.org/5f6e/12f9f4c9385152df83f761bc652b52364f8d.pdf), Peter Brinkmann: [Making Musical Apps](http://libpd.cc/read-the-book/),
